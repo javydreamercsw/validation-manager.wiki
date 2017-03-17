@@ -18,7 +18,7 @@ The application is web based for ease of access. Desktop, phone, etc. it's acces
 ## Import Data
 Import requirements and test cases from Excel to make the transition even easier from the paper based one.
 ## Context sensitive menus
-Based on selected item and your permissions you are presented with available actions and data views relevant to those permissions. Control what users see and can do within the system.
+Based on selected item and your [permissions](https://github.com/javydreamercsw/validation-manager/wiki/Home/_edit#groups-roles-and-permissions) you are presented with available actions and data views relevant to those permissions. Control what users see and can do within the system.
 ## Project Management
 ### Create 
 Create a Project.
