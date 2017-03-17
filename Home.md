@@ -15,6 +15,10 @@ There are other options out there, but they either cost an arm and a leg or does
 # Features
 ## Web Based
 The application is web based for ease of access. Desktop, phone, etc. it's accessible.
+## Import Data
+Import requirements and test cases from Excel to make the transition even easier from the paper based one.
+## Context sensitive menus
+Based on selected item and your permissions you are presented with available actions and data views relevant to those permissions. Control what users see and can do within the system.
 ## Project Management
 ### Create 
 Create a Project.
@@ -53,5 +57,7 @@ Assign Test Cases to different uses for execution.
 Execute test cases, recording results, adding attachments as supporting data. Everything is electronically signed and execution time recorded for analysis later.
 ### Review
 Optionally have a person review the execution.
+## Traceability
+Trace requirements from the User Needs down to the test cases and specific steps. This allows to provide report details like requirement coverage and requirement change impact scope among others. Right there at your finger tips.
 ## Groups, Roles and Permissions
 Give permissions to groups or individuals. From creating content, to executing test cases, to only viewing. You decide who sees what, globally or in a per project basis!
