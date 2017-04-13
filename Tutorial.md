@@ -1,7 +1,7 @@
 # Login into the system
 The first screen you'll find is the login prompt.
 
-![login prompt](https://github.com/javydreamercsw/validation-manager/blob/master/docs/images/screens/Login.png)
+![login prompt](images/screens/Login.png)
 
 Here you can enter your user credentials.
 
