@@ -1,4 +1,4 @@
-#Rendering as pdf files
+# Rendering as pdf files
 Validation Manager uses OpenOffice to render non-image attachments as pdf for display.
 
 ## Setting up OpenOffice
