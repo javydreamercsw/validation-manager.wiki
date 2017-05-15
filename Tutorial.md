@@ -31,7 +31,7 @@ The demo tab contains the accounts available to use the system. This is only ava
 
 ![Tester Tab](images/screens/Tester-Tab.png)
 
-In the tester tab you'll find all test cases assigned to you for execution, including the status of the ones you already executed. They will show here while you haven't locked them. See more on the [testing](Test Execution.md) page.
+In the tester tab you'll find all test cases assigned to you for execution, including the status of the ones you already executed. They will show here while you haven't locked them. See more on the [testing](Test_Execution.md) page.
 
 ##Quality Assurance Tab
 
