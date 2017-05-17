@@ -17,23 +17,23 @@ The project tree shows all projects, requirements and related items available to
 ## Main Tab
 Here's where most of the common action will take place. For example when selecting an item on the project tree, the values will be displayed on this tab. Also when editing those items this will allow to edit the appropriate fields.
 
-##Admin Tab
+## Admin Tab
 ![Admin Tab](images/screens/Admin-Tab.png)
 
 The administrator tab allows to perform the administrator level tasks like changing settings and managing the system.
 
-##Demo Tab
+## Demo Tab
 ![Demo Tab](images/screens/Demo-Tab.png)
 
 The demo tab contains the accounts available to use the system. This is only available when the application is on demo mode.
 
-##Tester Tab
+## Tester Tab
 
 ![Tester Tab](images/screens/Tester-Tab.png)
 
 In the tester tab you'll find all test cases assigned to you for execution, including the status of the ones you already executed. They will show here while you haven't locked them. See more on the [testing](Test_Execution) page.
 
-##Quality Assurance Tab
+## Quality Assurance Tab
 
 ![QA Tab](images/screens/QA-Tab.png)
 
