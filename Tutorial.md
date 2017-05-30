@@ -42,3 +42,15 @@ In this tab you'll be able to review completed test cases from your testers afte
 From there the review can be marked as pass or fail. 
 
 **Note:** Not clear yet how this will be handled on a failure in the review. So far my idea is to keep this record and create a new one to be re-executed. I usually want to keep the record of any failures.
+
+## User Profile
+
+![Profile Tab](images/screens/Profile-Tab.png)
+
+In this tab you can change the following:
+* First Name
+* Last Name
+* Username
+* Password
+* Email
+* Locale (to change UI language)
