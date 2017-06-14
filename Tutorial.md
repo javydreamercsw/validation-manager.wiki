@@ -22,11 +22,27 @@ Here's where most of the common action will take place. For example when selecti
 
 The administrator tab allows to perform the administrator level tasks like changing settings and managing the system.
 
+### Settings
+![Settings](images/screens/Settings-Tab.png)
+
+Here you can change various settings to affect features available and certain behaviors.
+
 ### Email Settings
 
 ![Email Settings](images/screens/Email-Tab.png)
 
 The Email settings tab allows you to configure Validation Manager to send emails to users. As well as testing the settings by sending a test email.
+
+### User Management
+
+![User Management](images/screens/User-Management-Tab.png)
+
+Manage users. From creation to modification.
+
+### Configuration
+![Configuration Tab](images/screens/Config-Tab.png)
+
+Configure various items from the system here. This affects drop downs and options across the system for customization.
 
 ## Demo Tab
 ![Demo Tab](images/screens/Demo-Tab.png)
